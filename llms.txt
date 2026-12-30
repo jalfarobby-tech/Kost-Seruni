@@ -1,0 +1,20 @@
+# Kost Seruni
+
+> Contoh website kost: kamar Standar Rp850.000, Plus Rp1.150.000, Studio Rp1.600.000 per bulan. Pilih kamar, lihat denah, hitung biaya, tanya lewat WhatsApp.
+
+## Berapa harga sewa kost di Kost Seruni?
+Kamar Standar Rp850.000, Plus Rp1.150.000, dan Studio Rp1.600.000 per bulan. Sewa 6 bulan hemat 5%, sewa 12 bulan hemat 10%.
+
+## Apakah listrik sudah termasuk?
+Listrik untuk lampu dan kipas sudah termasuk. Pemakaian AC tambah Rp100.000 per bulan.
+
+## Seberapa jauh dari kampus?
+Sekitar 5 menit jalan kaki ke gerbang kampus.
+
+## Boleh bawa tamu?
+Tamu boleh sampai pukul 21.00 di ruang bersama.
+
+## Bagaimana cara pesan kamar?
+Pilih kamar, tanya lewat WhatsApp, datang survei, lalu bayar uang muka.
+
+Website: https://jalfarobby-tech.github.io/kost-seruni/
