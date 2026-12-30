@@ -13,9 +13,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LodgingBusiness", "@id": "https://jalfarobby-tech.github.io/kost-seruni/#kost", "name": "Kost Seruni", "url": "https://jalfarobby-tech.github.io/kost-seruni/", "image": "https://jalfarobby-tech.github.io/kost-seruni/og.png", "description": "Contoh website kost: kamar Standar Rp850.000, Plus Rp1.150.000, Studio Rp1.600.000 per bulan. Pilih kamar, lihat denah, hitung biaya, tanya lewat WhatsApp.", "telephone": "+628197284796", "priceRange": "Rp850.000 - Rp1.600.000 per bulan", "makesOffer": [{"@type": "Offer", "name": "Kamar Standar", "price": 850000, "priceCurrency": "IDR"}, {"@type": "Offer", "name": "Kamar Plus", "price": 1150000, "priceCurrency": "IDR"}, {"@type": "Offer", "name": "Kamar Studio", "price": 1600000, "priceCurrency": "IDR"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Berapa harga sewa kost di Kost Seruni?", "acceptedAnswer": {"@type": "Answer", "text": "Kamar Standar Rp850.000, Plus Rp1.150.000, dan Studio Rp1.600.000 per bulan. Sewa 6 bulan hemat 5%, sewa 12 bulan hemat 10%."}}, {"@type": "Question", "name": "Apakah listrik sudah termasuk?", "acceptedAnswer": {"@type": "Answer", "text": "Listrik untuk lampu dan kipas sudah termasuk. Pemakaian AC tambah Rp100.000 per bulan."}}, {"@type": "Question", "name": "Seberapa jauh dari kampus?", "acceptedAnswer": {"@type": "Answer", "text": "Sekitar 5 menit jalan kaki ke gerbang kampus."}}, {"@type": "Question", "name": "Boleh bawa tamu?", "acceptedAnswer": {"@type": "Answer", "text": "Tamu boleh sampai pukul 21.00 di ruang bersama."}}, {"@type": "Question", "name": "Bagaimana cara pesan kamar?", "acceptedAnswer": {"@type": "Answer", "text": "Pilih kamar, tanya lewat WhatsApp, datang survei, lalu bayar uang muka."}}]}]}</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600&display=swap">
 <style>
-:root{--bg:#eef2fb;--card:#fff;--ink:#14235c;--soft:#4a5580;--line:#c9d3ee;--pop:#ffb820;--wall:#dbe3f7;--side:#b9c6ea;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1330;--card:#172048;--ink:#eef2ff;--soft:#b0badf;--line:#33407a;--wall:#2b3872;--side:#202b5a;color-scheme:dark}}
-:root[data-theme=dark]{--bg:#0d1330;--card:#172048;--ink:#eef2ff;--soft:#b0badf;--line:#33407a;--wall:#2b3872;--side:#202b5a;color-scheme:dark}
+:root{--bg:#f6f3ec;--card:#fff;--ink:#173d35;--soft:#4d625b;--line:#d9d2c3;--pop:#f4b942;--wall:#e8e1d2;--side:#cdbfa6;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1f1b;--card:#18302a;--ink:#f3f0e8;--soft:#b4c4bd;--line:#31514a;--wall:#27453d;--side:#1e3831;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f1f1b;--card:#18302a;--ink:#f3f0e8;--soft:#b4c4bd;--line:#31514a;--wall:#27453d;--side:#1e3831;color-scheme:dark}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
@@ -27,7 +27,7 @@ nav{display:flex;justify-content:space-between;align-items:center;padding-block:
 nav a{text-decoration:none;font-weight:600;padding:10px 6px}
 .g{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
-.btn{display:inline-block;background:var(--pop);color:#14235c;border:0;border-radius:12px;padding:14px 22px;font:600 17px Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.btn{display:inline-block;background:var(--pop);color:#173d35;border:0;border-radius:12px;padding:14px 22px;font:600 17px Figtree,sans-serif;text-decoration:none;cursor:pointer}
 .chip{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:10px 16px;font:600 15px Figtree,sans-serif;cursor:pointer}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
@@ -38,21 +38,19 @@ svg{max-width:100%;height:auto;display:block;margin:auto}
 table{width:100%;border-collapse:collapse}td{padding:10px 0;border-bottom:1px solid var(--line)}td+td{text-align:right;font-weight:600}
 label{display:block;margin:10px 0;font-weight:600}input[type=range]{width:100%;accent-color:var(--pop)}
 details{border-bottom:1px solid var(--line);padding:16px 0}summary{font-weight:600;cursor:pointer}
-#wa{position:fixed;right:16px;bottom:0;margin-bottom:calc(16px + env(safe-area-inset-bottom,0px));box-shadow:0 8px 24px #14235c55;border-radius:99px}
+#wa{position:fixed;right:16px;bottom:0;margin-bottom:calc(16px + env(safe-area-inset-bottom,0px));box-shadow:0 8px 24px #173d3555;border-radius:99px}
 footer{margin-bottom:96px!important}
+#stage{position:relative;height:clamp(360px,68vh,620px);border-radius:24px;overflow:hidden;background:#cfe6ea;border:1px solid var(--line)}#stage canvas{width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}.alat{position:absolute;top:12px;right:12px;display:flex;gap:8px}
 </style>
 </head>
 <body>
 <nav class="w"><a href="#top" style="font:800 24px 'Bricolage Grotesque'" data-nama></a><div><a href="#kamar">Kamar</a><a href="#biaya">Biaya</a><a href="#lokasi">Lokasi</a><a href="#faq">Tanya jawab</a></div></nav>
 
-<header id="top" class="w g" style="align-items:center;padding-block:24px 48px">
-  <div>
-    <h1>Pilih kamarmu langsung dari gedungnya.</h1>
-    <p>Kost putra-putri dekat kampus. Ketuk jendela kuning untuk lihat ukuran, harga, dan denah kamar yang masih kosong.</p>
-    <a class="btn" href="#detail">Lihat kamar terpilih</a>
-    <p style="margin-top:20px"><strong id="sisa"></strong></p>
-  </div>
-  <div><div class="row" id="filter" style="justify-content:center"></div><svg id="gedung" viewBox="-185 -215 545 500" width="560" aria-label="Gambar gedung kost, pilih kamar"></svg></div>
+<header id="top" class="w" style="padding-block:16px 40px">
+  <div class="g" style="align-items:end;margin-bottom:20px"><h1 style="margin:0">Keliling dulu, baru pilih kamar.</h1><div><p>Putar gedungnya, ketuk kamar berjendela terang yang masih kosong, lalu lihat isinya dalam 3D.</p><strong id="sisa"></strong></div></div>
+  <div class="row" id="filter"></div>
+  <div id="stage" aria-label="Model 3D gedung kost"><div class="alat"><button class="chip" id="jauh" aria-label="Perkecil">−</button><button class="chip" id="dekat" aria-label="Perbesar">+</button><button class="chip" id="waktu">Malam</button></div></div>
+  <div class="row" style="margin-top:14px"><select id="sel" class="chip" aria-label="Pilih kamar"></select><button class="btn" id="lihat">Lihat isi kamar</button></div>
 </header>
 
 <main class="w">
@@ -71,7 +69,7 @@ footer{margin-bottom:96px!important}
 
   <section id="lokasi" class="g" style="align-items:center">
     <div><h2>Semua dekat, tinggal jalan kaki</h2><table id="jarak"></table></div>
-    <svg viewBox="0 0 400 300" role="img" aria-label="Peta skematik sekitar kost"><rect width="400" height="300" rx="18" fill="var(--wall)"/><path d="M0 190H400M140 0V300M140 80H400M290 80V300" stroke="var(--card)" stroke-width="18" fill="none"/><path d="M175 190H140V80H290" stroke="#ffb820" stroke-width="6" stroke-dasharray="10 8" fill="none"/><g fill="var(--side)"><rect x="20" y="30" width="90" height="120" rx="8"/><rect x="170" y="215" width="90" height="60" rx="8"/><rect x="315" y="105" width="65" height="60" rx="8"/></g><rect x="260" y="30" width="80" height="34" rx="6" fill="var(--ink)"/><text x="300" y="52" fill="var(--bg)" text-anchor="middle" font-size="14">Kampus</text><circle cx="175" cy="190" r="14" fill="#ffb820" stroke="#14235c" stroke-width="4"/><text x="175" y="171" text-anchor="middle" fill="var(--ink)" font-size="14" font-weight="700">Kost</text></svg>
+    <svg viewBox="0 0 400 300" role="img" aria-label="Peta skematik sekitar kost"><rect width="400" height="300" rx="18" fill="var(--wall)"/><path d="M0 190H400M140 0V300M140 80H400M290 80V300" stroke="var(--card)" stroke-width="18" fill="none"/><path d="M175 190H140V80H290" stroke="#f4b942" stroke-width="6" stroke-dasharray="10 8" fill="none"/><g fill="var(--side)"><rect x="20" y="30" width="90" height="120" rx="8"/><rect x="170" y="215" width="90" height="60" rx="8"/><rect x="315" y="105" width="65" height="60" rx="8"/></g><rect x="260" y="30" width="80" height="34" rx="6" fill="var(--ink)"/><text x="300" y="52" fill="var(--bg)" text-anchor="middle" font-size="14">Kampus</text><circle cx="175" cy="190" r="14" fill="#f4b942" stroke="#173d35" stroke-width="4"/><text x="175" y="171" text-anchor="middle" fill="var(--ink)" font-size="14" font-weight="700">Kost</text></svg>
   </section>
 
   <section id="faq"><h2>Tanya jawab</h2>
@@ -85,6 +83,7 @@ footer{margin-bottom:96px!important}
   <footer class="card" style="margin-bottom:40px;text-align:center"><h2>Mau lihat langsung?</h2><a class="btn" id="survei" target="_blank" rel="noopener">Jadwalkan survei</a><p style="margin-top:16px">Template contoh: nama, harga, dan data kamar hanya ilustrasi.</p></footer>
 </main>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 // GANTI DATA KLIEN DI SINI
 const C={nama:'Kost Seruni',wa:'628197284796',
@@ -98,24 +97,6 @@ const $=s=>document.querySelector(s),rp=n=>'Rp'+Math.round(n).toLocaleString('id
 let pilih={f:1,i:0},saring='Semua',tipe='Plus';
 document.querySelectorAll('[data-nama]').forEach(e=>e.textContent=C.nama);
 
-const P=(x,y,z)=>[(x-y)*36.4,(x+y)*21-z*42];
-const poly=(pts,fill,x='')=>`<polygon points="${pts.map(p=>P(...p))}" fill="${fill}" stroke="var(--ink)" stroke-width="1.5" stroke-linejoin="round" ${x}/>`;
-const depan=(a,b,z,t,fill,x)=>poly([[a,2.6,z],[b,2.6,z],[b,2.6,t],[a,2.6,t]],fill,x);
-const samping=(a,b,z,t,fill)=>poly([[8,a,z],[8,b,z],[8,b,t],[8,a,t]],fill);
-function gedung(){
- let s=poly([[-.8,-.6,0],[9,-.6,0],[9,4,0],[-.8,4,0]],'var(--side)');
- C.lantai.forEach((l,f)=>{const z=f*1.4;
-  s+=samping(0,2.6,z,z+1.4,'var(--side)')+samping(.5,1.1,z+.4,z+1.1,'var(--card)')+samping(1.5,2.1,z+.4,z+1.1,'var(--card)');
-  l.forEach(([t,k],i)=>{const a=i*2,on=pilih.f==f&&pilih.i==i,dim=saring!='Semua'&&saring!=t;
-   s+=`<g class="r" tabindex="0" role="button" data-f="${f}" data-i="${i}" aria-label="Kamar ${f+1}0${i+1}, ${t}, ${k?'kosong':'terisi'}" opacity="${dim?.3:1}">`
-    +depan(a,a+2,z,z+1.4,on?'var(--ink)':'var(--wall)')
-    +depan(a+.25,a+1.05,z+.4,z+1.1,k?'#ffb820':'var(--card)')
-    +depan(a+1.3,a+1.75,z,z+1,'var(--side)')+'</g>';});
-  s+=poly([[0,2.6,z],[8,2.6,z],[8,3.2,z],[0,3.2,z]],'var(--card)');});
- s+=poly([[0,0,4.2],[8,0,4.2],[8,2.6,4.2],[0,2.6,4.2]],'var(--card)')+poly([[1,.6,4.8],[2.6,.6,4.8],[2.6,1.8,4.8],[1,1.8,4.8]],'var(--wall)');
- for(const [x,y] of [[-.4,3.6],[8.6,3.4],[8.7,.2]]){const [u,v]=P(x,y,0);s+=`<path d="M${u} ${v}v-24" stroke="var(--ink)" stroke-width="3"/><circle cx="${u}" cy="${v-36}" r="17" fill="#3f9d78"/>`}
- $('#gedung').innerHTML=s;
-}
 function denah(t){const w={Standar:150,Plus:180,Studio:240}[t];
  return `<svg viewBox="0 0 260 200" width="320" role="img" aria-label="Denah kamar ${t}" fill="none" stroke="var(--ink)" stroke-width="2"><rect x="${130-w/2}" y="10" width="${w}" height="180" stroke-width="6"/><g transform="translate(${130-w/2} 10)"><rect x="12" y="12" width="62" height="96" rx="6" fill="var(--wall)"/><rect x="20" y="18" width="46" height="20" rx="6"/><rect x="${w-42}" y="12" width="30" height="70"/><rect x="12" y="140" width="66" height="28"/><circle cx="45" cy="124" r="10"/>${t!='Standar'?`<path d="M${w-70} 180V115H${w}"/><circle cx="${w-22}" cy="140" r="11"/><rect x="${w-60}" y="150" width="24" height="18" rx="8"/>`:''}</g></svg>`}
 function detail(){const {f,i}=pilih,[t,k]=C.lantai[f][i],d=C.tipe[t],no=`${f+1}0${i+1}`;
@@ -127,8 +108,7 @@ function hitung(){const n=+$('#lama').value,d=n>=12?.1:n>=6?.05:0,sewa=C.tipe[ti
  $('#rinci').innerHTML=[[`Sewa ${tipe}`,rp(sewa)],...(d?[['Potongan','−'+rp(sewa*d)]]:[]),...ex.map(([a,b])=>[a,rp(b)])].map(([a,b])=>`<tr><td>${a}</td><td>${b}</td></tr>`).join('');
  $('#total').textContent=rp(total);$('#kirim').href=wa(`Halo, saya mau sewa kamar ${tipe} selama ${n} bulan. Perkiraan ${rp(total)}.`)}
 
-const ketuk=e=>{const g=e.target.closest('.r');if(!g||(e.type=='keydown'&&!['Enter',' '].includes(e.key)))return;e.preventDefault();pilih={f:+g.dataset.f,i:+g.dataset.i};gedung();detail();if(e.type=='keydown')$(`.r[data-f="${pilih.f}"][data-i="${pilih.i}"]`).focus()};
-$('#gedung').onclick=$('#gedung').onkeydown=ketuk;
+
 const nama=Object.keys(C.tipe);
 chips('#filter',['Semua',...nama],saring,v=>{saring=v;gedung()});
 chips('#pilih',nama,tipe,v=>{tipe=v;hitung()});
@@ -138,6 +118,82 @@ $('#jarak').innerHTML=Object.entries(C.jarak).map(([a,b])=>`<tr><td>${a}</td><td
 $('#sisa').textContent=C.lantai.flat().filter(k=>k[1]).length+' kamar masih kosong';
 $('#survei').href=wa('Halo, saya mau jadwalkan survei kost.');
 $('#lama').oninput=$('#tambah').onchange=hitung;
+// ===== MODEL 3D =====
+let gedung=()=>{},mode='luar';
+(()=>{
+const kotak=$('#stage');let R;
+try{R=new THREE.WebGLRenderer({antialias:true})}catch(e){kotak.innerHTML='<p style="padding:24px">Perangkat ini tidak mendukung 3D. Pilih kamar lewat daftar di bawah.</p>';return}
+const T=THREE,S=new T.Scene(),cam=new T.PerspectiveCamera(36,1,.1,300),luar=new T.Group(),dalam=new T.Group();S.add(luar,dalam);
+R.setPixelRatio(Math.min(devicePixelRatio,2));R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;kotak.prepend(R.domElement);
+const hemi=new T.HemisphereLight(0xffffff,0x8a7a66,.62),sun=new T.DirectionalLight(0xfff0d8,.65);sun.position.set(14,22,16);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-.0005;Object.assign(sun.shadow.camera,{left:-22,right:22,top:22,bottom:-22});S.add(hemi,sun);
+const tex=(w,h,fn,rx=1,ry=1)=>{const c=document.createElement('canvas');c.width=w;c.height=h;fn(c.getContext('2d'));const t=new T.CanvasTexture(c);t.wrapS=t.wrapT=T.RepeatWrapping;t.repeat.set(rx,ry);t.anisotropy=4;return t};
+const bata=tex(128,128,g=>{g.fillStyle='#e7d8c6';g.fillRect(0,0,128,128);for(let y=0;y<8;y++)for(let x=-1;x<4;x++){g.fillStyle=['#b4573a','#a94d33','#bd6142'][(x+y*2+3)%3];g.fillRect(x*32+(y%2)*16+1,y*16+1,30,14)}},2,1.5);
+const kayu=tex(128,128,g=>{for(let i=0;i<8;i++){g.fillStyle=['#b98a5a','#c49565','#ad7f51'][i%3];g.fillRect(0,i*16,128,15);g.fillStyle='#8a633f';g.fillRect((i*47)%128,i*16,2,15)}},2,2);
+const ubin=tex(64,64,g=>{g.fillStyle='#dfe9e6';g.fillRect(0,0,64,64);g.strokeStyle='#9bb5af';g.lineWidth=3;g.strokeRect(0,0,64,64)},4,4);
+const M={},m=(c,o)=>o?new T.MeshStandardMaterial({color:c,roughness:.85,...o}):M[c]||(M[c]=new T.MeshStandardMaterial({color:c,roughness:.85}));
+const add=(p,geo,mat,x,y,z)=>{const o=new T.Mesh(geo,typeof mat=='string'?m(mat):mat);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;p.add(o);return o};
+const box=(p,w,h,d,mat,x,y,z)=>add(p,new T.BoxGeometry(w,h,d),mat,x,y,z);
+const cyl=(p,r,h,mat,x,y,z)=>add(p,new T.CylinderGeometry(r,r,h,18),mat,x,y,z);
+const bola=(p,r,mat,x,y,z)=>add(p,new T.IcosahedronGeometry(r,1),mat,x,y,z);
+const pohon=(x,z,s=1)=>{cyl(luar,.18*s,2*s,'#6b4a32',x,s,z);[[0,2.6,0,1.1],[.6,2.2,.2,.7],[-.6,2.3,-.2,.8]].forEach(([a,b,c,r],i)=>bola(luar,r*s,m(['#3f7d55','#4f9363','#35704a'][i],{flatShading:true}),x+a*s,b*s,z+c*s))};
+// halaman, jalan, pagar, pohon
+box(luar,30,.4,22,'#8fae6b',0,-.2,1);box(luar,30,.42,4,'#4a4d52',0,-.19,10);for(let x=-13;x<14;x+=3)box(luar,1.4,.02,.15,'#f3d36b',x,.03,10);
+box(luar,19,.1,4.5,'#cfc6b8',0,.05,4.2);for(let x=-14;x<=14;x+=.7)if(Math.abs(x)>2)box(luar,.1,1,.1,'#173d35',x,.5,7.6);
+[[-11.5,3,1.2],[-12,-5,1],[11.5,4,1],[12,-4,1.3],[-6,6.6,.5],[6,6.6,.5]].forEach(a=>pohon(...a));
+// motor parkir
+[-7,-5.4,5.6].forEach((x,i)=>{const g=new T.Group();g.position.set(x,0,4.6);luar.add(g);[-.55,.55].forEach(z=>{const r=add(g,new T.TorusGeometry(.33,.11,8,18),'#1d1d1f',0,.43,z);r.rotation.y=Math.PI/2});box(g,.34,.35,1,['#c23b32','#2f5f8a','#222'][i],0,.7,0);box(g,.3,.12,.55,'#151515',0,.93,-.2);box(g,.75,.07,.07,'#888',0,1.2,.5);box(g,.1,.7,.1,'#888',0,.8,.55)});
+// papan nama
+const papan=tex(512,128,g=>{g.fillStyle='#173d35';g.fillRect(0,0,512,128);g.fillStyle='#f4b942';g.font='700 66px sans-serif';g.textAlign='center';g.fillText(C.nama,256,88)});
+box(luar,4.4,1.1,.2,[0,0,0,0,0,0].map((_,i)=>i==4?m('#fff',{map:papan}):m('#173d35')),0,10.3,2.1);
+// unit kamar
+const units=[],bataM=m('#fff',{map:bata});
+C.lantai.forEach((l,f)=>l.forEach(([t,k],i)=>{const g=new T.Group();g.position.set(-6+i*4,f*3.1,0);g.userData={f,i,t};luar.add(g);units.push(g);
+ box(g,3.96,3,4,i%3?'#f1e7d6':bataM,0,1.5,0);
+ box(g,1,2.1,.12,'#6e4527',-1,1.05,2.03);box(g,.08,.08,.08,'#e8c35a',-.68,1.05,2.12);
+ box(g,1.7,1.35,.12,'#fbfaf6',.75,1.65,2.02);box(g,1.5,1.15,.14,k?m('#ffd77a',{emissive:'#ffb32e',emissiveIntensity:.55}):m('#5f7f8c',{roughness:.2,metalness:.4}),.75,1.65,2.03);box(g,.07,1.15,.16,'#fbfaf6',.75,1.65,2.04);
+ box(g,.3,1.2,.18,k?'#f4b942':'#9a8f86',1.6,1.6,2.05);
+ box(g,4,.18,1.2,'#d9d0c1',0,.02,2.6);box(g,4,.08,.08,'#173d35',0,1.05,3.15);for(let x=-1.9;x<2;x+=.38)box(g,.05,1,.05,'#173d35',x,.55,3.15);
+ if(t!='Standar'){box(g,.8,.5,.3,'#eef0ee',.8,2.65,2.15);cyl(g,.17,.05,'#777',.95,2.65,2.32).rotation.x=Math.PI/2}
+ cyl(g,.18,.3,'#a85a3c',1.55,.26,2.8);bola(g,.3,'#3f7d55',1.55,.65,2.8);}));
+// atap, toren, tangga
+box(luar,16.4,.35,4.6,'#8d3f2c',0,9.45,0);box(luar,16.4,.5,.2,'#8d3f2c',0,9.8,-2.2);
+[[-5,0],[-3,-.4]].forEach(([x,z])=>{cyl(luar,.8,1.4,'#e98b2e',x,10.9,z);cyl(luar,.4,.25,'#c96f18',x,11.7,z);box(luar,1.4,.55,1.4,'#666',x,9.9,z)});
+for(let n=0;n<20;n++)box(luar,1.5,.16,.42,'#cfc6b8',8.8,n*.31+.1,4-n*.36);
+const pilih3=new T.LineSegments(new T.EdgesGeometry(new T.BoxGeometry(4.02,3.06,4.3)),new T.LineBasicMaterial({color:'#ffd23f'}));luar.add(pilih3);
+const hantu=m('#cfd6d2',{transparent:true,opacity:.18,depthWrite:false});
+// isi kamar
+function isi(t){dalam.children.slice().forEach(o=>dalam.remove(o));const w={Standar:6,Plus:8,Studio:10}[t],d=6,g=dalam,x0=-w/2;
+ box(g,w,.3,d,m('#fff',{map:kayu}),0,-.15,0);box(g,w,3,.2,'#f1e7d6',0,1.5,-3.1);box(g,.2,3,d,'#2f6656',x0-.1,1.5,0);
+ box(g,2.3,.45,3.4,'#6e4527',x0+1.3,.25,-1.2);box(g,2.15,.35,3.25,'#fbfaf6',x0+1.3,.62,-1.2);box(g,2.2,.14,2.1,'#c4603f',x0+1.3,.85,-.6);box(g,1.6,.2,.6,'#fff',x0+1.3,.9,-2.4);box(g,2.4,1.2,.15,'#6e4527',x0+1.3,.8,-2.95);
+ box(g,1.8,.1,.8,'#b98a5a',x0+1.2,1,2.2);[-.8,.8].forEach(a=>box(g,.08,1,.7,'#333',x0+1.2+a,.5,2.2));box(g,.7,.45,.06,'#1d1d1f',x0+1.2,1.3,2.4);box(g,.7,.1,.7,'#f4b942',x0+1.2,.6,1.3);box(g,.7,.8,.1,'#f4b942',x0+1.2,1,.98);
+ box(g,1.3,2.4,.7,'#d8b88c',.2,1.2,-2.65);box(g,.04,2.2,.02,'#6e4527',.2,1.2,-2.29);
+ box(g,1.7,1.2,.08,'#fbfaf6',-1.3+(w-6)/4,2,-2.98);box(g,1.5,1,.1,m('#bfe3f2',{emissive:'#6fb6d6',emissiveIntensity:.3}),-1.3+(w-6)/4,2,-2.97);
+ box(g,2.4,.03,1.8,'#2f6656',0,.02,.6);cyl(g,.25,.45,'#a85a3c',.3,.23,2.4);bola(g,.45,'#3f7d55',.3,.9,2.4);
+ if(t!='Standar'){const bx=w/2-1.25;box(g,2.5,.06,2.5,m('#fff',{map:ubin}),bx,.04,-1.75);box(g,.12,2.1,2.5,'#dfe9e6',bx-1.25,1.05,-1.75);box(g,.9,2.1,.12,'#dfe9e6',bx+.8,1.05,-.5);
+  cyl(g,.35,.45,'#fff',bx+.4,.28,-2.3);box(g,.7,.6,.25,'#fff',bx+.4,.7,-2.75);box(g,.6,.15,.45,'#fff',bx-.7,.95,-2.7);cyl(g,.08,.9,'#bbb',bx-.7,.45,-2.7)}
+ if(t=='Studio'){const px=w/2-1.3;box(g,2.4,.95,.8,'#2f6656',px,.48,2.4);box(g,2.5,.1,.9,'#eee6d8',px,1,2.4);cyl(g,.22,.06,'#222',px-.5,1.08,2.4);cyl(g,.18,.35,'#c4603f',px+.6,1.22,2.4);box(g,1.3,.4,.3,'#fff',1.9,2.6,-2.85)}}
+// kamera
+let th=.45,ph=1.2,zoom=1,now=null,kotor=true;const fokus=new T.Vector3(),diam=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const target=()=>{const asp=cam.aspect,base=mode=='luar'?31:17;return{th,ph,r:base*zoom*Math.max(1,1.35/asp),y:mode=='luar'?4:.8}};
+(function loop(){requestAnimationFrame(loop);const t=target();if(!now)now={...t};let jalan=false;for(const k in t){const d=t[k]-now[k];if(Math.abs(d)>.002){now[k]+=d*(diam?1:.14);jalan=true}}
+ if(!jalan&&!kotor)return;kotor=false;fokus.set(0,now.y,0);cam.position.set(now.r*Math.sin(now.ph)*Math.sin(now.th),now.y+now.r*Math.cos(now.ph),now.r*Math.sin(now.ph)*Math.cos(now.th));cam.lookAt(fokus);R.render(S,cam)})();
+new ResizeObserver(()=>{const w=kotak.clientWidth,h=kotak.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();kotor=true}).observe(kotak);
+let awal=null,geser=0;const el=R.domElement,ray=new T.Raycaster();
+el.onpointerdown=e=>{awal=[e.clientX,e.clientY];geser=0;el.setPointerCapture(e.pointerId)};
+el.onpointermove=e=>{if(!awal)return;const dx=e.clientX-awal[0],dy=e.clientY-awal[1];geser+=Math.abs(dx)+Math.abs(dy);awal=[e.clientX,e.clientY];th-=dx*.008;ph=Math.min(1.45,Math.max(.45,ph-dy*.005))};
+el.onpointerup=e=>{awal=null;if(geser>8||mode!='luar')return;const b=el.getBoundingClientRect();ray.setFromCamera({x:(e.clientX-b.left)/b.width*2-1,y:1-(e.clientY-b.top)/b.height*2},cam);const h=ray.intersectObjects(units,true)[0];if(h){const u=h.object.parent.userData;pilihKamar(u.f,u.i)}};
+el.onpointercancel=()=>awal=null;
+gedung=()=>{luar.visible=mode=='luar';dalam.visible=!luar.visible;const [t]=C.lantai[pilih.f][pilih.i];if(mode=='dalam')isi(t);
+ units.forEach(u=>{const redup=saring!='Semua'&&saring!=u.userData.t;u.children.forEach(o=>{o.userData.asli=o.userData.asli||o.material;o.material=redup?hantu:o.userData.asli})});
+ pilih3.position.set(-6+pilih.i*4,pilih.f*3.1+1.5,.1);kotor=true};
+$('#lihat').onclick=()=>{mode=mode=='luar'?'dalam':'luar';th=mode=='luar'?.45:.35;ph=mode=='luar'?1.2:.75;zoom=1;$('#lihat').textContent=mode=='luar'?'Lihat isi kamar':'Kembali ke gedung';gedung()};
+$('#dekat').onclick=()=>zoom=Math.max(.6,zoom-.15);$('#jauh').onclick=()=>zoom=Math.min(1.5,zoom+.15);
+let malam=false;$('#waktu').onclick=()=>{malam=!malam;hemi.intensity=malam?.25:.62;sun.intensity=malam?.15:.65;S.background=new T.Color(malam?'#10202b':'#cfe6ea');$('#waktu').textContent=malam?'Siang':'Malam';kotor=true};
+S.background=new T.Color('#cfe6ea');
+})();
+function pilihKamar(f,i){pilih={f,i};$('#sel').value=f+'-'+i;gedung();detail()}
+$('#sel').innerHTML=C.lantai.flatMap((l,f)=>l.map(([t,k],i)=>`<option value="${f}-${i}">Kamar ${f+1}0${i+1}, ${t}, ${k?'kosong':'terisi'}</option>`)).join('');
+$('#sel').value='1-0';$('#sel').onchange=e=>pilihKamar(...e.target.value.split('-').map(Number));
 gedung();detail();hitung();
 </script>
 <a class="btn" id="wa" href="https://wa.me/628197284796?text=Halo%2C%20saya%20mau%20tanya%20kamar%20kost." target="_blank" rel="noopener">Chat WhatsApp</a>
